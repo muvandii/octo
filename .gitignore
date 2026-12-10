@@ -1,0 +1,16 @@
+# environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# generated datasets (run `make data`; deterministic from fixed seeds)
+data/*.csv
+
+# notebook gate results are per-learner
+notebooks/*/progress/*.json
+solutions/*/progress/*.json
+
+# OS noise
+.DS_Store

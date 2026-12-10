@@ -1,0 +1,22 @@
+# Core — everything the notebooks import
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+
+# Charts (Week 1, Day 4)
+mplfinance>=0.12.10b0
+six>=1.16            # mplfinance imports six explicitly
+
+# Notebooks
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.10
+nbclient>=0.10
+jupytext>=1.16
+
+# Course tooling
+pytest>=8.0
+
+# Optional, for Week 2 reading only (the course ships its own engine):
+# backtesting>=0.3.3
+# backtrader>=1.9.78
